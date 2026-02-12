@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafiq Ande Rama — Fullstack Developer & AI Engineer</title>
+    <meta name="description"
+        content="Portfolio Rafiq Ande Rama — Fullstack Developer & AI Engineer. Mahasiswa S1 Sistem Informasi Universitas Dharma Andalas.">
+    <meta name="keywords"
+        content="Rafiq Ande Rama, portfolio, fullstack developer, AI engineer, sistem informasi, web developer, game developer">
+    <meta property="og:title" content="Rafiq Ande Rama — Portfolio">
+    <meta property="og:description"
+        content="Fullstack Developer & AI Engineer — Mahasiswa S1 Sistem Informasi Universitas Dharma Andalas.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <a href="#hero" class="nav__logo">
+            <span class="nav__logo-symbol">&lt;/&gt;</span>
+            <span class="nav__logo-text">Rafiq<span class="accent">Dev</span></span>
+        </a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="navLinks">
+            <li><a href="#about" class="nav__link">About</a></li>
+            <li><a href="#skills" class="nav__link">Skills</a></li>
+            <li><a href="#projects" class="nav__link">Projects</a></li>
+            <li><a href="#experience" class="nav__link">Experience</a></li>
+            <li><a href="#contact" class="nav__link">Contact</a></li>
+            <li>
+                <button class="nav__terminal-btn" id="terminalToggle">
+                    <span class="terminal-icon">⌘</span> Terminal
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <canvas class="hero__canvas" id="heroCanvas"></canvas>
+        <div class="hero__content">
+            <div class="hero__glitch-container">
+                <p class="hero__greeting">
+                    <span class="typing-cursor">&gt;</span>
+                    <span id="heroGreeting" class="hero__greeting-text"></span>
+                </p>
+            </div>
+            <h1 class="hero__name">
+                <span class="hero__name-line" data-text="Rafiq Ande">Rafiq Ande</span>
+                <span class="hero__name-line accent-gradient" data-text="Rama">Rama</span>
+            </h1>
+            <p class="hero__tagline">Fullstack Developer · AI Engineer · Game Developer</p>
+            <p class="hero__desc">
+                Mahasiswa S1 Sistem Informasi di
+                <span class="highlight">Universitas Dharma Andalas</span> yang membangun jembatan antara
+                <span class="highlight">kode elegan</span>,
+                <span class="highlight">kecerdasan buatan</span>, dan
+                <span class="highlight">pengalaman interaktif</span>
+            </p>
+            <div class="hero__actions">
+                <a href="#projects" class="btn btn--primary">
+                    <span class="btn__text">Explore Projects</span>
+                    <span class="btn__glow"></span>
+                </a>
+                <a href="https://github.com/RAR27DEV" target="_blank" class="btn btn--ghost">
+                    <span class="btn__text">🐙 GitHub Profile</span>
+                </a>
+            </div>
+            <div class="hero__scroll-indicator">
+                <div class="scroll-line"></div>
+                <span>Scroll to explore</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">&lt;about&gt;</span>
+                <h2 class="section__title">Siapa <span class="accent-gradient">Saya</span>?</h2>
+            </div>
+            <div class="about__grid">
+                <div class="about__card about__card--main glass-card reveal-up">
+                    <div class="about__avatar-frame">
+                        <div class="about__avatar-glow"></div>
+                        <div class="about__avatar" id="aboutAvatar">
+                            <img src="assets/profile.jpg" alt="Rafiq Ande Rama" class="about__avatar-img">
+                        </div>
+                    </div>
+                    <div class="about__info">
+                        <h3 class="about__name">Rafiq Ande Rama</h3>
+                        <p class="about__role">Fullstack Developer & AI Engineer</p>
+                        <p class="about__bio">
+                            Seorang mahasiswa S1 Sistem Informasi di Universitas Dharma Andalas
+                            yang passionate dalam mengeksplorasi persimpangan antara pengembangan
+                            web fullstack, kecerdasan buatan, dan pengembangan game interaktif.
+                        </p>
+                        <p class="about__bio">
+                            Berpengalaman sebagai Asisten Dosen PBO 1 & 2, pernah magang sebagai
+                            Junior Programmer di KBMDG Studio membuat game & virtual lab edukatif.
+                            Suka mengeksplorasi berbagai platform mulai dari web, desktop,
+                            hingga game development dengan Unity dan Roblox.
+                        </p>
+                    </div>
+                </div>
+                <div class="about__stats reveal-up">
+                    <div class="stat-card glass-card">
+                        <span class="stat-card__number" data-count="22">0</span>
+                        <span class="stat-card__label">GitHub Repositories</span>
+                        <div class="stat-card__bar" style="--bar-width: 85%"></div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-card__number" data-count="3">0</span>
+                        <span class="stat-card__label">AI Projects</span>
+                        <div class="stat-card__bar" style="--bar-width: 60%"></div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-card__number" data-count="2">0</span>
+                        <span class="stat-card__label">Semester Asisten Dosen</span>
+                        <div class="stat-card__bar" style="--bar-width: 70%"></div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-card__number" data-count="4">0</span>
+                        <span class="stat-card__label">Tech Domains</span>
+                        <div class="stat-card__bar" style="--bar-width: 80%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">&lt;skills&gt;</span>
+                <h2 class="section__title">Skill <span class="accent-gradient">Constellation</span></h2>
+                <p class="section__subtitle">Hover untuk melihat detail setiap skill</p>
+            </div>
+            <div class="skills__grid">
+                <!-- Frontend -->
+                <div class="skill-group reveal-up">
+                    <h3 class="skill-group__title">
+                        <span class="skill-group__icon">🎨</span> Frontend
+                    </h3>
+                    <div class="skill-group__items">
+                        <div class="skill-node" data-level="90">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">HTML/CSS</span>
+                        </div>
+                        <div class="skill-node" data-level="88">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">JavaScript</span>
+                        </div>
+                        <div class="skill-node" data-level="85">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">React.js</span>
+                        </div>
+                        <div class="skill-node" data-level="80">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">Three.js</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Backend -->
+                <div class="skill-group reveal-up">
+                    <h3 class="skill-group__title">
+                        <span class="skill-group__icon">⚙️</span> Backend
+                    </h3>
+                    <div class="skill-group__items">
+                        <div class="skill-node" data-level="85">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">Node.js</span>
+                        </div>
+                        <div class="skill-node" data-level="85">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">Python</span>
+                        </div>
+                        <div class="skill-node" data-level="82">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">Laravel</span>
+                        </div>
+                        <div class="skill-node" data-level="80">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">Java</span>
+                        </div>
+                        <div class="skill-node" data-level="78">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- AI / ML -->
+                <div class="skill-group reveal-up">
+                    <h3 class="skill-group__title">
+                        <span class="skill-group__icon">🧠</span> AI / ML
+                    </h3>
+                    <div class="skill-group__items">
+                        <div class="skill-node" data-level="85">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">Gemini API</span>
+                        </div>
+                        <div class="skill-node" data-level="82">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">OpenAI API</span>
+                        </div>
+                        <div class="skill-node" data-level="80">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">NLP</span>
+                        </div>
+                        <div class="skill-node" data-level="78">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">LLM Integration</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Game Dev & Tools -->
+                <div class="skill-group reveal-up">
+                    <h3 class="skill-group__title">
+                        <span class="skill-group__icon">🎮</span> Game Dev & Tools
+                    </h3>
+                    <div class="skill-group__items">
+                        <div class="skill-node" data-level="85">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">Unity</span>
+                        </div>
+                        <div class="skill-node" data-level="82">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">Roblox</span>
+                        </div>
+                        <div class="skill-node" data-level="80">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">Adobe Flash</span>
+                        </div>
+                        <div class="skill-node" data-level="88">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">Git</span>
+                        </div>
+                        <div class="skill-node" data-level="82">
+                            <div class="skill-node__ring"><svg viewBox="0 0 36 36">
+                                    <circle cx="18" cy="18" r="16" />
+                                    <circle cx="18" cy="18" r="16" class="skill-node__progress" />
+                                </svg></div>
+                            <span class="skill-node__name">Docker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">&lt;projects&gt;</span>
+                <h2 class="section__title">Featured <span class="accent-gradient">Projects</span></h2>
+                <p class="section__subtitle">Sebagian dari 22+ repository di GitHub</p>
+            </div>
+            <div class="projects__filter reveal-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">AI / ML</button>
+                <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+                <button class="filter-btn" data-filter="game">Game & Edu</button>
+            </div>
+            <div class="projects__grid">
+                <!-- Project 1: Luna AI -->
+                <article class="project-card glass-card reveal-up" data-category="ai">
+                    <div class="project-card__preview">
+                        <div class="project-card__preview-bg" style="--c1: var(--cyan); --c2: var(--purple)">
+                            <svg class="project-card__visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <radialGradient id="lunaGlow" cx="50%" cy="50%">
+                                        <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.3" />
+                                        <stop offset="100%" stop-color="transparent" />
+                                    </radialGradient>
+                                </defs>
+                                <circle cx="200" cy="110" r="90" fill="url(#lunaGlow)" class="svg-pulse" />
+                                <!-- 3D head wireframe -->
+                                <ellipse cx="200" cy="95" rx="38" ry="45" fill="none" stroke="#00f0ff"
+                                    stroke-width="1.5" opacity="0.7" />
+                                <ellipse cx="200" cy="95" rx="38" ry="45" fill="none" stroke="#a855f7"
+                                    stroke-width="0.8" stroke-dasharray="4 4" opacity="0.5"
+                                    transform="rotate(15 200 95)" />
+                                <!-- Eyes -->
+                                <circle cx="185" cy="88" r="4" fill="#00f0ff" class="svg-blink" />
+                                <circle cx="215" cy="88" r="4" fill="#00f0ff" class="svg-blink" />
+                                <!-- Crescent moon -->
+                                <path d="M310 40 A20 20 0 1 0 310 80 A15 15 0 1 1 310 40Z" fill="#a855f7"
+                                    opacity="0.6" />
+                                <!-- Neural connections -->
+                                <line x1="80" y1="50" x2="150" y2="80" stroke="#00f0ff" stroke-width="0.5"
+                                    opacity="0.4" />
+                                <line x1="250" y1="75" x2="320" y2="55" stroke="#a855f7" stroke-width="0.5"
+                                    opacity="0.4" />
+                                <line x1="90" y1="160" x2="160" y2="130" stroke="#00f0ff" stroke-width="0.5"
+                                    opacity="0.3" />
+                                <line x1="240" y1="135" x2="330" y2="170" stroke="#a855f7" stroke-width="0.5"
+                                    opacity="0.3" />
+                                <!-- Nodes -->
+                                <circle cx="80" cy="50" r="3" fill="#00f0ff" opacity="0.6" class="svg-float" />
+                                <circle cx="320" cy="55" r="3" fill="#a855f7" opacity="0.6" class="svg-float" />
+                                <circle cx="90" cy="160" r="2.5" fill="#00f0ff" opacity="0.5" />
+                                <circle cx="330" cy="170" r="2.5" fill="#a855f7" opacity="0.5" />
+                                <!-- Label -->
+                                <text x="200" y="175" text-anchor="middle" fill="#00f0ff"
+                                    font-family="JetBrains Mono,monospace" font-size="14" font-weight="700"
+                                    opacity="0.8">LUNA AI</text>
+                                <text x="200" y="195" text-anchor="middle" fill="#a0a0b8"
+                                    font-family="Outfit,sans-serif" font-size="10" opacity="0.6">3D AI Assistant</text>
+                            </svg>
+                        </div>
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/RAR27DEV/Luna-AI" target="_blank"
+                                class="project-card__link">View on GitHub →</a>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <span class="project-card__category">AI / ML</span>
+                        <h3 class="project-card__title">Luna AI — 3D AI Assistant</h3>
+                        <p class="project-card__desc">AI assistant 3D interaktif dengan tampilan visual immersive.
+                            Menggabungkan frontend web dengan backend AI untuk pengalaman percakapan yang natural.</p>
+                        <div class="project-card__stack">
+                            <span class="tag">HTML</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">AI</span>
+                            <span class="tag">3D</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project 2: Rika AI -->
+                <article class="project-card glass-card reveal-up" data-category="ai">
+                    <div class="project-card__preview">
+                        <div class="project-card__preview-bg" style="--c1: var(--magenta); --c2: var(--cyan)">
+                            <svg class="project-card__visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <radialGradient id="rikaGlow" cx="50%" cy="50%">
+                                        <stop offset="0%" stop-color="#e040fb" stop-opacity="0.25" />
+                                        <stop offset="100%" stop-color="transparent" />
+                                    </radialGradient>
+                                </defs>
+                                <circle cx="200" cy="110" r="85" fill="url(#rikaGlow)" class="svg-pulse" />
+                                <!-- Monitor -->
+                                <rect x="130" y="40" width="140" height="100" rx="8" fill="none" stroke="#e040fb"
+                                    stroke-width="1.5" opacity="0.7" />
+                                <rect x="140" y="50" width="120" height="75" rx="4" fill="rgba(224,64,251,0.05)"
+                                    stroke="#e040fb" stroke-width="0.5" opacity="0.4" />
+                                <!-- Terminal lines -->
+                                <line x1="150" y1="65" x2="220" y2="65" stroke="#00f0ff" stroke-width="1.5"
+                                    opacity="0.6" class="svg-type" />
+                                <line x1="150" y1="78" x2="195" y2="78" stroke="#39ff7f" stroke-width="1.5"
+                                    opacity="0.5" />
+                                <line x1="150" y1="91" x2="240" y2="91" stroke="#e040fb" stroke-width="1.5"
+                                    opacity="0.4" />
+                                <line x1="150" y1="104" x2="210" y2="104" stroke="#00f0ff" stroke-width="1.5"
+                                    opacity="0.3" />
+                                <!-- Stand -->
+                                <line x1="200" y1="140" x2="200" y2="160" stroke="#e040fb" stroke-width="2"
+                                    opacity="0.5" />
+                                <line x1="170" y1="160" x2="230" y2="160" stroke="#e040fb" stroke-width="2"
+                                    opacity="0.5" />
+                                <!-- Brain icon -->
+                                <circle cx="70" cy="80" r="20" fill="none" stroke="#00f0ff" stroke-width="1"
+                                    opacity="0.4" stroke-dasharray="3 3" />
+                                <text x="70" y="85" text-anchor="middle" fill="#00f0ff" font-size="18"
+                                    opacity="0.6">🧠</text>
+                                <line x1="90" y1="80" x2="130" y2="90" stroke="#00f0ff" stroke-width="0.5" opacity="0.3"
+                                    stroke-dasharray="4 4" />
+                                <!-- Label -->
+                                <text x="200" y="185" text-anchor="middle" fill="#e040fb"
+                                    font-family="JetBrains Mono,monospace" font-size="14" font-weight="700"
+                                    opacity="0.8">RIKA AI</text>
+                                <text x="200" y="205" text-anchor="middle" fill="#a0a0b8"
+                                    font-family="Outfit,sans-serif" font-size="10" opacity="0.6">Local PC
+                                    Assistant</text>
+                            </svg>
+                        </div>
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/RAR27DEV/Rika-AI" target="_blank"
+                                class="project-card__link">View on GitHub →</a>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <span class="project-card__category">AI / ML</span>
+                        <h3 class="project-card__title">Rika AI — Local PC Assistant</h3>
+                        <p class="project-card__desc">AI assistant yang berjalan secara lokal di PC. Dibangun sepenuhnya
+                            dengan Python untuk memberikan bantuan cerdas tanpa perlu koneksi cloud.</p>
+                        <div class="project-card__stack">
+                            <span class="tag">Python</span>
+                            <span class="tag">AI</span>
+                            <span class="tag">Local LLM</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project 3: AI Quiz Generator -->
+                <article class="project-card glass-card reveal-up" data-category="ai">
+                    <div class="project-card__preview">
+                        <div class="project-card__preview-bg" style="--c1: var(--purple); --c2: var(--green)">
+                            <svg class="project-card__visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <radialGradient id="quizGlow" cx="50%" cy="45%">
+                                        <stop offset="0%" stop-color="#a855f7" stop-opacity="0.2" />
+                                        <stop offset="100%" stop-color="transparent" />
+                                    </radialGradient>
+                                </defs>
+                                <circle cx="200" cy="100" r="80" fill="url(#quizGlow)" class="svg-pulse" />
+                                <!-- Chrome extension popup -->
+                                <rect x="120" y="25" width="160" height="130" rx="10" fill="rgba(168,85,247,0.06)"
+                                    stroke="#a855f7" stroke-width="1.2" opacity="0.7" />
+                                <rect x="120" y="25" width="160" height="22" rx="10" fill="rgba(168,85,247,0.1)" />
+                                <circle cx="135" cy="36" r="4" fill="#ff5f57" opacity="0.6" />
+                                <circle cx="147" cy="36" r="4" fill="#ffbd2e" opacity="0.6" />
+                                <circle cx="159" cy="36" r="4" fill="#27c93f" opacity="0.6" />
+                                <!-- Quiz cards -->
+                                <rect x="135" y="58" width="130" height="18" rx="4" fill="rgba(39,201,63,0.1)"
+                                    stroke="#39ff7f" stroke-width="0.8" opacity="0.6" />
+                                <text x="145" y="70" fill="#39ff7f" font-family="JetBrains Mono" font-size="8"
+                                    opacity="0.7">A) Answer option</text>
+                                <rect x="135" y="82" width="130" height="18" rx="4" fill="rgba(168,85,247,0.1)"
+                                    stroke="#a855f7" stroke-width="0.8" opacity="0.5" />
+                                <text x="145" y="94" fill="#a855f7" font-family="JetBrains Mono" font-size="8"
+                                    opacity="0.7">B) Answer option</text>
+                                <rect x="135" y="106" width="130" height="18" rx="4" fill="rgba(0,240,255,0.1)"
+                                    stroke="#00f0ff" stroke-width="0.8" opacity="0.5" />
+                                <text x="145" y="118" fill="#00f0ff" font-family="JetBrains Mono" font-size="8"
+                                    opacity="0.7">C) Answer option</text>
+                                <!-- Gemini sparkle -->
+                                <text x="330" y="60" fill="#a855f7" font-size="22" opacity="0.5"
+                                    class="svg-float">✨</text>
+                                <text x="65" y="110" fill="#39ff7f" font-size="18" opacity="0.4"
+                                    class="svg-float">💡</text>
+                                <!-- Label -->
+                                <text x="200" y="178" text-anchor="middle" fill="#a855f7"
+                                    font-family="JetBrains Mono,monospace" font-size="14" font-weight="700"
+                                    opacity="0.8">AI QUIZ GEN</text>
+                                <text x="200" y="198" text-anchor="middle" fill="#a0a0b8"
+                                    font-family="Outfit,sans-serif" font-size="10" opacity="0.6">Chrome Extension</text>
+                            </svg>
+                        </div>
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/RAR27DEV/Extension-AI-Quiz-Generator" target="_blank"
+                                class="project-card__link">View on GitHub →</a>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <span class="project-card__category">AI / ML</span>
+                        <h3 class="project-card__title">AI Quiz Generator Extension</h3>
+                        <p class="project-card__desc">Chrome extension yang auto-generate quiz berdasarkan topik
+                            menggunakan Gemini AI. Mendukung berbagai tingkat pendidikan, integrasi Google Classroom &
+                            MongoDB.</p>
+                        <div class="project-card__stack">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Gemini API</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Chrome Extension</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project 4: Block Nexus -->
+                <article class="project-card glass-card reveal-up" data-category="fullstack">
+                    <div class="project-card__preview">
+                        <div class="project-card__preview-bg" style="--c1: var(--green); --c2: var(--cyan)">
+                            <svg class="project-card__visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Network blocks -->
+                                <rect x="60" y="50" width="50" height="50" rx="8" fill="rgba(39,201,63,0.1)"
+                                    stroke="#39ff7f" stroke-width="1" opacity="0.6" class="svg-float" />
+                                <rect x="175" y="30" width="50" height="50" rx="8" fill="rgba(0,240,255,0.1)"
+                                    stroke="#00f0ff" stroke-width="1" opacity="0.7" />
+                                <rect x="290" y="50" width="50" height="50" rx="8" fill="rgba(39,201,63,0.1)"
+                                    stroke="#39ff7f" stroke-width="1" opacity="0.6" class="svg-float" />
+                                <rect x="120" y="120" width="50" height="50" rx="8" fill="rgba(0,240,255,0.1)"
+                                    stroke="#00f0ff" stroke-width="1" opacity="0.5" />
+                                <rect x="230" y="120" width="50" height="50" rx="8" fill="rgba(39,201,63,0.1)"
+                                    stroke="#39ff7f" stroke-width="1" opacity="0.5" />
+                                <!-- Connections -->
+                                <line x1="110" y1="75" x2="175" y2="55" stroke="#39ff7f" stroke-width="0.8"
+                                    opacity="0.4" />
+                                <line x1="225" y1="55" x2="290" y2="75" stroke="#00f0ff" stroke-width="0.8"
+                                    opacity="0.4" />
+                                <line x1="85" y1="100" x2="145" y2="120" stroke="#39ff7f" stroke-width="0.8"
+                                    opacity="0.3" />
+                                <line x1="200" y1="80" x2="145" y2="120" stroke="#00f0ff" stroke-width="0.8"
+                                    opacity="0.3" />
+                                <line x1="200" y1="80" x2="255" y2="120" stroke="#39ff7f" stroke-width="0.8"
+                                    opacity="0.3" />
+                                <line x1="315" y1="100" x2="255" y2="120" stroke="#00f0ff" stroke-width="0.8"
+                                    opacity="0.3" />
+                                <!-- Block text -->
+                                <text x="85" y="80" text-anchor="middle" fill="#39ff7f" font-family="JetBrains Mono"
+                                    font-size="7" opacity="0.7">BLOCK</text>
+                                <text x="200" y="60" text-anchor="middle" fill="#00f0ff" font-family="JetBrains Mono"
+                                    font-size="7" opacity="0.7">NODE</text>
+                                <text x="315" y="80" text-anchor="middle" fill="#39ff7f" font-family="JetBrains Mono"
+                                    font-size="7" opacity="0.7">BLOCK</text>
+                                <!-- Docker icon -->
+                                <text x="145" y="150" text-anchor="middle" fill="#00f0ff" font-size="16"
+                                    opacity="0.5">🐳</text>
+                                <text x="255" y="150" text-anchor="middle" fill="#39ff7f" font-size="16"
+                                    opacity="0.5">⚡</text>
+                                <!-- Label -->
+                                <text x="200" y="195" text-anchor="middle" fill="#39ff7f"
+                                    font-family="JetBrains Mono,monospace" font-size="14" font-weight="700"
+                                    opacity="0.8">BLOCK NEXUS</text>
+                                <text x="200" y="212" text-anchor="middle" fill="#a0a0b8"
+                                    font-family="Outfit,sans-serif" font-size="10" opacity="0.6">Fullstack +
+                                    Docker</text>
+                            </svg>
+                        </div>
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/RAR27DEV/Block-Nexus" target="_blank"
+                                class="project-card__link">View on GitHub →</a>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <span class="project-card__category">Fullstack</span>
+                        <h3 class="project-card__title">Block Nexus</h3>
+                        <p class="project-card__desc">Aplikasi web fullstack dengan arsitektur modern, termasuk
+                            containerization menggunakan Docker untuk deployment yang scalable.</p>
+                        <div class="project-card__stack">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">HTML</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project 5: Undaily Store -->
+                <article class="project-card glass-card reveal-up" data-category="fullstack">
+                    <div class="project-card__preview">
+                        <div class="project-card__preview-bg" style="--c1: var(--cyan); --c2: var(--magenta)">
+                            <svg class="project-card__visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Shopping bag -->
+                                <rect x="150" y="40" width="100" height="110" rx="12" fill="rgba(0,240,255,0.06)"
+                                    stroke="#00f0ff" stroke-width="1.2" opacity="0.7" />
+                                <path d="M175 60 Q175 35 200 35 Q225 35 225 60" fill="none" stroke="#e040fb"
+                                    stroke-width="1.5" opacity="0.6" />
+                                <!-- Product cards -->
+                                <rect x="165" y="72" width="28" height="28" rx="4" fill="rgba(224,64,251,0.1)"
+                                    stroke="#e040fb" stroke-width="0.6" opacity="0.5" />
+                                <rect x="200" y="72" width="28" height="28" rx="4" fill="rgba(0,240,255,0.1)"
+                                    stroke="#00f0ff" stroke-width="0.6" opacity="0.5" />
+                                <rect x="165" y="107" width="28" height="28" rx="4" fill="rgba(0,240,255,0.1)"
+                                    stroke="#00f0ff" stroke-width="0.6" opacity="0.5" />
+                                <rect x="200" y="107" width="28" height="28" rx="4" fill="rgba(224,64,251,0.1)"
+                                    stroke="#e040fb" stroke-width="0.6" opacity="0.5" />
+                                <!-- React logo -->
+                                <ellipse cx="320" cy="70" rx="25" ry="10" fill="none" stroke="#00f0ff"
+                                    stroke-width="0.8" opacity="0.4" transform="rotate(0 320 70)" />
+                                <ellipse cx="320" cy="70" rx="25" ry="10" fill="none" stroke="#00f0ff"
+                                    stroke-width="0.8" opacity="0.4" transform="rotate(60 320 70)" />
+                                <ellipse cx="320" cy="70" rx="25" ry="10" fill="none" stroke="#00f0ff"
+                                    stroke-width="0.8" opacity="0.4" transform="rotate(120 320 70)" />
+                                <circle cx="320" cy="70" r="3" fill="#00f0ff" opacity="0.6" />
+                                <!-- Cart icon -->
+                                <text x="80" y="100" fill="#e040fb" font-size="22" opacity="0.4"
+                                    class="svg-float">🛒</text>
+                                <!-- Label -->
+                                <text x="200" y="178" text-anchor="middle" fill="#00f0ff"
+                                    font-family="JetBrains Mono,monospace" font-size="14" font-weight="700"
+                                    opacity="0.8">UNDAILY STORE</text>
+                                <text x="200" y="198" text-anchor="middle" fill="#a0a0b8"
+                                    font-family="Outfit,sans-serif" font-size="10" opacity="0.6">React.js
+                                    E-Commerce</text>
+                            </svg>
+                        </div>
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/RAR27DEV/undaily-store-React-js" target="_blank"
+                                class="project-card__link">View on GitHub →</a>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <span class="project-card__category">Fullstack</span>
+                        <h3 class="project-card__title">Undaily Store</h3>
+                        <p class="project-card__desc">E-commerce web app yang dibangun dengan React.js. Fitur lengkap
+                            mulai dari katalog produk, keranjang belanja, hingga checkout.</p>
+                        <div class="project-card__stack">
+                            <span class="tag">React.js</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project 6: Game Platform Education -->
+                <article class="project-card glass-card reveal-up" data-category="game">
+                    <div class="project-card__preview">
+                        <div class="project-card__preview-bg" style="--c1: var(--magenta); --c2: var(--purple)">
+                            <svg class="project-card__visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Game controller -->
+                                <rect x="130" y="55" width="140" height="80" rx="20" fill="rgba(224,64,251,0.06)"
+                                    stroke="#e040fb" stroke-width="1.2" opacity="0.6" />
+                                <!-- D-pad -->
+                                <rect x="158" y="82" width="8" height="26" rx="2" fill="#e040fb" opacity="0.5" />
+                                <rect x="149" y="91" width="26" height="8" rx="2" fill="#e040fb" opacity="0.5" />
+                                <!-- Buttons -->
+                                <circle cx="230" cy="82" r="6" fill="none" stroke="#a855f7" stroke-width="1.2"
+                                    opacity="0.6" />
+                                <circle cx="245" cy="95" r="6" fill="none" stroke="#00f0ff" stroke-width="1.2"
+                                    opacity="0.6" />
+                                <circle cx="230" cy="108" r="6" fill="none" stroke="#39ff7f" stroke-width="1.2"
+                                    opacity="0.6" />
+                                <circle cx="215" cy="95" r="6" fill="none" stroke="#e040fb" stroke-width="1.2"
+                                    opacity="0.6" />
+                                <!-- Education symbols -->
+                                <text x="80" y="65" fill="#a855f7" font-size="20" opacity="0.4"
+                                    class="svg-float">🎓</text>
+                                <text x="310" y="80" fill="#e040fb" font-size="18" opacity="0.4"
+                                    class="svg-float">📖</text>
+                                <text x="70" y="150" fill="#39ff7f" font-size="16" opacity="0.3">⭐</text>
+                                <text x="330" y="150" fill="#00f0ff" font-size="16" opacity="0.3">🏆</text>
+                                <!-- Label -->
+                                <text x="200" y="168" text-anchor="middle" fill="#e040fb"
+                                    font-family="JetBrains Mono,monospace" font-size="14" font-weight="700"
+                                    opacity="0.8">GAME PLATFORM</text>
+                                <text x="200" y="188" text-anchor="middle" fill="#a0a0b8"
+                                    font-family="Outfit,sans-serif" font-size="10" opacity="0.6">Education Game</text>
+                            </svg>
+                        </div>
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/RAR27DEV/Game-Platform-Education" target="_blank"
+                                class="project-card__link">View on GitHub →</a>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <span class="project-card__category">Game & Edu</span>
+                        <h3 class="project-card__title">Game Platform Education</h3>
+                        <p class="project-card__desc">Platform game edukatif yang menggabungkan pembelajaran interaktif
+                            dengan mekanisme game yang engaging untuk pengalaman belajar yang menyenangkan.</p>
+                        <div class="project-card__stack">
+                            <span class="tag">Web</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Education</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project 7: Edu Platform -->
+                <article class="project-card glass-card reveal-up" data-category="game">
+                    <div class="project-card__preview">
+                        <div class="project-card__preview-bg" style="--c1: var(--purple); --c2: var(--green)">
+                            <svg class="project-card__visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Open book -->
+                                <path d="M200 140 L200 50 Q160 40 120 50 L120 140 Q160 130 200 140Z"
+                                    fill="rgba(168,85,247,0.06)" stroke="#a855f7" stroke-width="1" opacity="0.6" />
+                                <path d="M200 140 L200 50 Q240 40 280 50 L280 140 Q240 130 200 140Z"
+                                    fill="rgba(39,201,63,0.06)" stroke="#39ff7f" stroke-width="1" opacity="0.6" />
+                                <!-- Page lines -->
+                                <line x1="140" y1="65" x2="185" y2="60" stroke="#a855f7" stroke-width="0.6"
+                                    opacity="0.4" />
+                                <line x1="140" y1="80" x2="185" y2="75" stroke="#a855f7" stroke-width="0.6"
+                                    opacity="0.3" />
+                                <line x1="140" y1="95" x2="185" y2="90" stroke="#a855f7" stroke-width="0.6"
+                                    opacity="0.3" />
+                                <line x1="215" y1="60" x2="260" y2="65" stroke="#39ff7f" stroke-width="0.6"
+                                    opacity="0.4" />
+                                <line x1="215" y1="75" x2="260" y2="80" stroke="#39ff7f" stroke-width="0.6"
+                                    opacity="0.3" />
+                                <line x1="215" y1="90" x2="260" y2="95" stroke="#39ff7f" stroke-width="0.6"
+                                    opacity="0.3" />
+                                <!-- Floating elements -->
+                                <text x="80" y="80" fill="#a855f7" font-size="20" opacity="0.4"
+                                    class="svg-float">📚</text>
+                                <text x="320" y="70" fill="#39ff7f" font-size="18" opacity="0.4"
+                                    class="svg-float">💻</text>
+                                <circle cx="90" cy="150" r="15" fill="none" stroke="#a855f7" stroke-width="0.6"
+                                    opacity="0.2" stroke-dasharray="3 3" />
+                                <circle cx="310" cy="140" r="12" fill="none" stroke="#39ff7f" stroke-width="0.6"
+                                    opacity="0.2" stroke-dasharray="3 3" />
+                                <!-- Label -->
+                                <text x="200" y="178" text-anchor="middle" fill="#a855f7"
+                                    font-family="JetBrains Mono,monospace" font-size="14" font-weight="700"
+                                    opacity="0.8">EDU PLATFORM</text>
+                                <text x="200" y="198" text-anchor="middle" fill="#a0a0b8"
+                                    font-family="Outfit,sans-serif" font-size="10" opacity="0.6">Digital
+                                    Education</text>
+                            </svg>
+                        </div>
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/RAR27DEV/Edu-Platform" target="_blank"
+                                class="project-card__link">View on GitHub →</a>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <span class="project-card__category">Game & Edu</span>
+                        <h3 class="project-card__title">Edu Platform</h3>
+                        <p class="project-card__desc">Platform edukasi digital untuk mempermudah proses belajar mengajar
+                            dengan fitur-fitur pembelajaran interaktif dan manajemen konten.</p>
+                        <div class="project-card__stack">
+                            <span class="tag">Web</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Education</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project 8: IG Downloader -->
+                <article class="project-card glass-card reveal-up" data-category="fullstack">
+                    <div class="project-card__preview">
+                        <div class="project-card__preview-bg" style="--c1: var(--green); --c2: var(--purple)">
+                            <svg class="project-card__visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Download arrow -->
+                                <line x1="200" y1="35" x2="200" y2="110" stroke="#39ff7f" stroke-width="2.5"
+                                    opacity="0.6" />
+                                <path d="M180 95 L200 120 L220 95" fill="none" stroke="#39ff7f" stroke-width="2.5"
+                                    opacity="0.7" />
+                                <!-- Download tray -->
+                                <path d="M140 120 L140 145 Q140 155 150 155 L250 155 Q260 155 260 145 L260 120"
+                                    fill="none" stroke="#a855f7" stroke-width="1.5" opacity="0.5" />
+                                <!-- Media icons -->
+                                <rect x="75" y="60" width="35" height="25" rx="4" fill="rgba(168,85,247,0.08)"
+                                    stroke="#a855f7" stroke-width="0.8" opacity="0.5" />
+                                <polygon points="88,67 88,80 97,73" fill="#a855f7" opacity="0.5" />
+                                <rect x="290" y="60" width="35" height="25" rx="4" fill="rgba(39,201,63,0.08)"
+                                    stroke="#39ff7f" stroke-width="0.8" opacity="0.5" />
+                                <polygon points="303,67 303,80 312,73" fill="#39ff7f" opacity="0.5" />
+                                <!-- Connection lines -->
+                                <line x1="110" y1="73" x2="180" y2="73" stroke="#a855f7" stroke-width="0.5"
+                                    opacity="0.3" stroke-dasharray="4 4" />
+                                <line x1="220" y1="73" x2="290" y2="73" stroke="#39ff7f" stroke-width="0.5"
+                                    opacity="0.3" stroke-dasharray="4 4" />
+                                <!-- Progress bars -->
+                                <rect x="155" y="132" width="90" height="4" rx="2" fill="rgba(39,201,63,0.2)" />
+                                <rect x="155" y="132" width="60" height="4" rx="2" fill="#39ff7f" opacity="0.6" />
+                                <!-- Label -->
+                                <text x="200" y="185" text-anchor="middle" fill="#39ff7f"
+                                    font-family="JetBrains Mono,monospace" font-size="14" font-weight="700"
+                                    opacity="0.8">DOWNLOADER</text>
+                                <text x="200" y="205" text-anchor="middle" fill="#a0a0b8"
+                                    font-family="Outfit,sans-serif" font-size="10" opacity="0.6">Fullstack Video
+                                    Tool</text>
+                            </svg>
+                        </div>
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/RAR27DEV/ig-downloader" target="_blank"
+                                class="project-card__link">View on GitHub →</a>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <span class="project-card__category">Fullstack</span>
+                        <h3 class="project-card__title">Video Downloader</h3>
+                        <p class="project-card__desc">Aplikasi fullstack untuk download video dari berbagai platform
+                            sosial media. Terdiri dari frontend dan backend terpisah dengan arsitektur microservice.</p>
+                        <div class="project-card__stack">
+                            <span class="tag">Node.js</span>
+                            <span class="tag">React</span>
+                            <span class="tag">REST API</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project 9: Web Store Aneka PC -->
+                <article class="project-card glass-card reveal-up" data-category="fullstack">
+                    <div class="project-card__preview">
+                        <div class="project-card__preview-bg" style="--c1: var(--cyan); --c2: var(--green)">
+                            <svg class="project-card__visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                                <!-- PC/Monitor shape -->
+                                <rect x="100" y="35" width="200" height="120" rx="8" fill="rgba(0,240,255,0.04)"
+                                    stroke="#00f0ff" stroke-width="1.2" opacity="0.6" />
+                                <rect x="100" y="35" width="200" height="20" rx="8" fill="rgba(0,240,255,0.06)" />
+                                <!-- URL bar -->
+                                <rect x="130" y="42" width="140" height="8" rx="4" fill="rgba(0,240,255,0.08)"
+                                    stroke="#00f0ff" stroke-width="0.4" opacity="0.4" />
+                                <!-- Product grid -->
+                                <rect x="115" y="65" width="52" height="38" rx="4" fill="rgba(39,201,63,0.06)"
+                                    stroke="#39ff7f" stroke-width="0.6" opacity="0.4" />
+                                <rect x="174" y="65" width="52" height="38" rx="4" fill="rgba(0,240,255,0.06)"
+                                    stroke="#00f0ff" stroke-width="0.6" opacity="0.4" />
+                                <rect x="233" y="65" width="52" height="38" rx="4" fill="rgba(39,201,63,0.06)"
+                                    stroke="#39ff7f" stroke-width="0.6" opacity="0.4" />
+                                <rect x="115" y="110" width="52" height="38" rx="4" fill="rgba(0,240,255,0.06)"
+                                    stroke="#00f0ff" stroke-width="0.6" opacity="0.4" />
+                                <rect x="174" y="110" width="52" height="38" rx="4" fill="rgba(39,201,63,0.06)"
+                                    stroke="#39ff7f" stroke-width="0.6" opacity="0.4" />
+                                <rect x="233" y="110" width="52" height="38" rx="4" fill="rgba(0,240,255,0.06)"
+                                    stroke="#00f0ff" stroke-width="0.6" opacity="0.4" />
+                                <!-- Product icons -->
+                                <text x="141" y="89" text-anchor="middle" font-size="14" opacity="0.5">🖥️</text>
+                                <text x="200" y="89" text-anchor="middle" font-size="14" opacity="0.5">⌨️</text>
+                                <text x="259" y="89" text-anchor="middle" font-size="14" opacity="0.5">🖱️</text>
+                                <text x="141" y="134" text-anchor="middle" font-size="14" opacity="0.5">💾</text>
+                                <text x="200" y="134" text-anchor="middle" font-size="14" opacity="0.5">🎧</text>
+                                <text x="259" y="134" text-anchor="middle" font-size="14" opacity="0.5">📱</text>
+                                <!-- Stand -->
+                                <line x1="200" y1="155" x2="200" y2="170" stroke="#00f0ff" stroke-width="2"
+                                    opacity="0.4" />
+                                <line x1="170" y1="170" x2="230" y2="170" stroke="#00f0ff" stroke-width="2"
+                                    opacity="0.4" />
+                                <!-- Label -->
+                                <text x="200" y="193" text-anchor="middle" fill="#00f0ff"
+                                    font-family="JetBrains Mono,monospace" font-size="14" font-weight="700"
+                                    opacity="0.8">ANEKA PC</text>
+                                <text x="200" y="212" text-anchor="middle" fill="#a0a0b8"
+                                    font-family="Outfit,sans-serif" font-size="10" opacity="0.6">Web Store</text>
+                            </svg>
+                        </div>
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/RAR27DEV/Web-Store-Aneka-Pc" target="_blank"
+                                class="project-card__link">View on GitHub →</a>
+                        </div>
+                    </div>
+                    <div class="project-card__body">
+                        <span class="project-card__category">Fullstack</span>
+                        <h3 class="project-card__title">Web Store Aneka PC</h3>
+                        <p class="project-card__desc">Website toko komputer lengkap dengan katalog produk, manajemen
+                            inventori, dan fitur e-commerce untuk toko retail PC.</p>
+                        <div class="project-card__stack">
+                            <span class="tag">Web</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">E-Commerce</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="projects__more reveal-up">
+                <a href="https://github.com/RAR27DEV?tab=repositories" target="_blank" class="btn btn--ghost">
+                    <span class="btn__text">🐙 Lihat Semua 22+ Repository di GitHub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">&lt;experience&gt;</span>
+                <h2 class="section__title">Journey <span class="accent-gradient">Timeline</span></h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline__line"></div>
+                <div class="timeline__item reveal-up">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__content glass-card">
+                        <span class="timeline__date">2025 — 2026</span>
+                        <h3 class="timeline__title">Asisten Dosen PBO 1 & 2</h3>
+                        <p class="timeline__company">🎓 Universitas Dharma Andalas</p>
+                        <p class="timeline__desc">Menjadi asisten dosen untuk mata kuliah Pemrograman Berorientasi Objek
+                            (PBO) 1 dan 2 selama 2 semester. Membantu dosen dalam mengajar, membimbing mahasiswa, dan
+                            menilai tugas praktikum.</p>
+                        <div class="timeline__tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">OOP</span>
+                            <span class="tag">Teaching</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline__item reveal-up">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__content glass-card">
+                        <span class="timeline__date">2024 — Present</span>
+                        <h3 class="timeline__title">Junior Programmer (Intern)</h3>
+                        <p class="timeline__company">🏢 KBMDG Studio</p>
+                        <p class="timeline__desc">Magang sebagai Junior Programmer di startup KBMDG Studio. Tugas utama
+                            membuat aplikasi game edukatif dan virtual lab interaktif menggunakan Adobe Flash dan
+                            teknologi web. Juga mengembangkan konten pembelajaran berbasis game.</p>
+                        <div class="timeline__tags">
+                            <span class="tag">Adobe Flash</span>
+                            <span class="tag">Web</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">Game Dev</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline__item reveal-up">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__content glass-card">
+                        <span class="timeline__date">Ongoing</span>
+                        <h3 class="timeline__title">Fullstack Developer & AI Explorer</h3>
+                        <p class="timeline__company">🚀 Freelance & Open Source</p>
+                        <p class="timeline__desc">Aktif mengembangkan proyek-proyek web fullstack dan aplikasi AI. Dari
+                            AI assistant (Luna & Rika) hingga e-commerce platform dan Chrome extension. 22+ repository
+                            di GitHub.</p>
+                        <div class="timeline__tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">AI</span>
+                            <span class="tag">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline__item reveal-up">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__content glass-card">
+                        <span class="timeline__date">Present</span>
+                        <h3 class="timeline__title">Mahasiswa S1 Sistem Informasi</h3>
+                        <p class="timeline__company">🎓 Universitas Dharma Andalas</p>
+                        <p class="timeline__desc">Menempuh pendidikan S1 Sistem Informasi dengan fokus pada pengembangan
+                            web fullstack dan AI engineering. Aktif eksplorasi Unity dan Roblox untuk game development.
+                        </p>
+                        <div class="timeline__tags">
+                            <span class="tag">Sistem Informasi</span>
+                            <span class="tag">Fullstack</span>
+                            <span class="tag">AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">&lt;contact&gt;</span>
+                <h2 class="section__title">Let's <span class="accent-gradient">Connect</span></h2>
+                <p class="section__subtitle">Ada project menarik? Atau sekadar ingin ngobrol tentang tech? Reach out!
+                </p>
+            </div>
+            <div class="contact__grid">
+                <div class="contact__info reveal-up">
+                    <a href="mailto:rafiqanderama1@gmail.com" class="contact__card glass-card">
+                        <span class="contact__card-icon">📧</span>
+                        <div>
+                            <span class="contact__card-label">Email</span>
+                            <span class="contact__card-value">rafiqanderama1@gmail.com</span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/RAR27DEV" target="_blank" class="contact__card glass-card">
+                        <span class="contact__card-icon">🐙</span>
+                        <div>
+                            <span class="contact__card-label">GitHub</span>
+                            <span class="contact__card-value">github.com/RAR27DEV</span>
+                        </div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/rafiq-ande-rama-742204267/" target="_blank"
+                        class="contact__card glass-card">
+                        <span class="contact__card-icon">💼</span>
+                        <div>
+                            <span class="contact__card-label">LinkedIn</span>
+                            <span class="contact__card-value">Rafiq Ande Rama</span>
+                        </div>
+                    </a>
+                    <a href="https://instagram.com/rafiq_ande_rama" target="_blank" class="contact__card glass-card">
+                        <span class="contact__card-icon">📸</span>
+                        <div>
+                            <span class="contact__card-label">Instagram</span>
+                            <span class="contact__card-value">@rafiq_ande_rama</span>
+                        </div>
+                    </a>
+                </div>
+                <form class="contact__form glass-card reveal-up" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="formName" class="form-input" placeholder=" " required>
+                        <label for="formName" class="form-label">Your Name</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="formEmail" class="form-input" placeholder=" " required>
+                        <label for="formEmail" class="form-label">Your Email</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="formMessage" class="form-input form-textarea" placeholder=" " required
+                            rows="4"></textarea>
+                        <label for="formMessage" class="form-label">Your Message</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">
+                        <span class="btn__text">Send Message</span>
+                        <span class="btn__glow"></span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__text">
+                    <span class="typing-cursor">&gt;</span>
+                    Crafted with <span class="accent">passion</span> by <span class="accent">Rafiq Ande Rama</span>
+                </p>
+                <p class="footer__copy">&copy; 2026 Rafiq Ande Rama. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Terminal Overlay -->
+    <div class="terminal" id="terminal">
+        <div class="terminal__header">
+            <div class="terminal__dots">
+                <span class="terminal__dot terminal__dot--red"></span>
+                <span class="terminal__dot terminal__dot--yellow"></span>
+                <span class="terminal__dot terminal__dot--green"></span>
+            </div>
+            <span class="terminal__title">rafiq@portfolio:~</span>
+            <button class="terminal__close" id="terminalClose">✕</button>
+        </div>
+        <div class="terminal__body" id="terminalBody">
+            <div class="terminal__output" id="terminalOutput"></div>
+            <div class="terminal__input-line">
+                <span class="terminal__prompt">visitor@rafiq-dev:~$</span>
+                <input type="text" class="terminal__input" id="terminalInput" autocomplete="off" spellcheck="false"
+                    autofocus>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
